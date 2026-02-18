@@ -1,0 +1,27 @@
+{
+  "name": "tvs-wellness-quiz",
+  "version": "2.0.0",
+  "description": "A beautiful, SEO-optimized wellness quiz that recommends the perfect vegan vitamin supplement. Built by The Vitamin Shots.",
+  "main": "tvs-wellness-quiz.php",
+  "author": "The Vitamin Shots <dev@thevitaminshots.com> (https://thevitaminshots.com)",
+  "license": "GPL-2.0",
+  "homepage": "https://thevitaminshots.com/quiz/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thevitaminshots/tvs-wellness-quiz.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thevitaminshots/tvs-wellness-quiz/issues"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "quiz",
+    "wellness",
+    "vitamins",
+    "vegan",
+    "supplement",
+    "seo",
+    "interactive"
+  ]
+}

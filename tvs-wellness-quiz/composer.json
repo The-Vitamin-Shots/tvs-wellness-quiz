@@ -1,0 +1,34 @@
+{
+  "name": "thevitaminshots/tvs-wellness-quiz",
+  "description": "A beautiful, SEO-optimized wellness quiz WordPress plugin that recommends the perfect vegan vitamin supplement.",
+  "type": "wordpress-plugin",
+  "version": "2.0.0",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "The Vitamin Shots",
+      "email": "dev@thevitaminshots.com",
+      "homepage": "https://thevitaminshots.com",
+      "role": "Developer"
+    }
+  ],
+  "homepage": "https://thevitaminshots.com/quiz/",
+  "support": {
+    "issues": "https://github.com/thevitaminshots/tvs-wellness-quiz/issues",
+    "source": "https://github.com/thevitaminshots/tvs-wellness-quiz"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "quiz",
+    "wellness",
+    "vitamins",
+    "vegan",
+    "supplement",
+    "recommendation",
+    "seo"
+  ],
+  "require": {
+    "php": ">=7.4"
+  }
+}
